@@ -1,0 +1,15 @@
+# Virtual environment
+workshop-env/
+
+# Radiology reports (patient data — do not upload)
+radiology_reports/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
