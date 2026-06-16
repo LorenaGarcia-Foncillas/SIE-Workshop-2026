@@ -134,6 +134,14 @@ print(response["message"]["content"])
 | `ollama run <model>` | Start an interactive chat with a model |
 | `ollama rm <model>` | Delete a downloaded model |
 | `ollama serve` | Start the Ollama server (Linux only; macOS/Windows auto-start) |
+| `ollama show <model>` | Show details about a downloaded model (parameters, size, etc.) |
+
+### Browse Available Models
+
+To see what models are available to download, you can:
+
+- **Ollama model library:** Visit [https://ollama.com/library](https://ollama.com/library) to browse all available models, filter by size, and see documentation for each one.
+- **Search from the terminal:** Run `ollama search <keyword>` to find models by name (e.g., `ollama search llama`).
 
 ---
 
